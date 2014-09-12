@@ -15,8 +15,24 @@
 [meetup1-hamazy-slides]: http://www.slideshare.net/hamazy/kasaifp-spray-intro
 [meetup1-fujiyan18-slides]: https://gist.github.com/fujiyan/e1b58d3d447843509477
 
+第零回　型定義・決起集会
+====================
+
+２０１４年７月４日([Doorkeeper][meetup0-dk])
+
+企画飲み会。[ノート][meetup0-notes]。
+
+参加者： [@tataminomusi]、[@hamazy]、[@florets1]、[@kansaidaniel]、[@kazuhito_m]
+
+[meetup0-dk]: http://kansaifp.doorkeeper.jp/events/12654
+[meetup0-notes]: https://app.simplenote.com/publish/9KKftb
+
+<!-- Twitterリンク -->
+
 [@florets1]: https://twitter.com/florets1
 [@posaune]: https://twitter.com/posaune
 [@tataminomusi]: https://twitter.com/tataminomusi
 [@hamazy]: https://twitter.com/hamazy
 [@fujiyan18]: https://twitter.com/fujiyan18
+[@kazuhito_m]: https://twitter.com/kazuhito_m
+[@kansaidaniel]: https://twitter.com/kansaidaniel
