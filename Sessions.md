@@ -52,3 +52,7 @@
 [@fujiyan18]: https://twitter.com/fujiyan18
 [@kazuhito_m]: https://twitter.com/kazuhito_m
 [@kansaidaniel]: https://twitter.com/kansaidaniel
+[@didy_kithz]: https://twitter.com/didy_kithz
+[@murase_syuka]: https://twitter.com/murase_syuka
+[@wakamatz]: https://twitter.com/wakamatz
+[@tnoda]: https://twitter.com/tnoda
