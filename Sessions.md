@@ -6,7 +6,7 @@
 + [@didy_kithz]　すごいYesodうれしく学ぼう ([スライド][meetup2-didy_kithz-slides])
 + [@murase_syuka]　coq入門 ([スライド][meetup2-murase_syuka-slides])
 + [@wakamatz]　λ計算からの圏論入門 ([スライド][meetup2-wakamatz-slides])
-+ [@tnoda_]　非 Clojure プログラマのための Clojure のはなし ([スライド][meetup2-tnoda-slides])
++ [@tnoda]　非 Clojure プログラマのための Clojure のはなし ([スライド][meetup2-tnoda-slides])
 
 [meetup2-dk]: http://kansaifp.doorkeeper.jp/events/17206
 [meetup2-didy_kithz-slides]: about:blank
@@ -55,4 +55,4 @@
 [@didy_kithz]: https://twitter.com/didy_kithz
 [@murase_syuka]: https://twitter.com/murase_syuka
 [@wakamatz]: https://twitter.com/wakamatz
-[@tnoda]: https://twitter.com/tnoda
+[@tnoda]: https://twitter.com/tnoda_
