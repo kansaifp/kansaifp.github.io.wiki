@@ -1,3 +1,19 @@
+第弐回　型継承・更なる修練
+======================
+
+２０１４年１２月６日([Doorkeeper][meetup2-dk])
+
++ [@didy_kithz]　すごいYesodうれしく学ぼう ([スライド][meetup2-didy_kithz-slides])
++ [@murase_syuka]　coq入門 ([スライド][meetup2-murase_syuka-slides])
++ [@wakamatz]　λ計算からの圏論入門 ([スライド][meetup2-wakamatz-slides])
++ [@tnoda]　非 Clojure プログラマのための Clojure のはなし ([スライド][meetup2-tnoda-slides])
+
+[meetup2-dk]: http://kansaifp.doorkeeper.jp/events/17206
+[meetup2-didy_kithz-slides]: about:blank
+[meetup2-murase_syuka-slides]: about:blank
+[meetup2-wakamatz-slides]: about:blank
+[meetup2-tnoda-slides]: about:blank
+
 第壱回　型宣言・道場開き
 ====================
 
