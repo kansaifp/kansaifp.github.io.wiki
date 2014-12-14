@@ -12,7 +12,7 @@
 [meetup2-didy_kithz-slides]: about:blank
 [meetup2-murase_syuka-slides]: about:blank
 [meetup2-wakamatz-slides]: about:blank
-[meetup2-tnoda-slides]: about:blank
+[meetup2-tnoda-slides]: https://speakerdeck.com/tnoda/clojure-for-non-clojurians
 
 第壱回　型宣言・道場開き
 ====================
