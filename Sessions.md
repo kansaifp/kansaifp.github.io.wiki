@@ -11,7 +11,7 @@
 [meetup2-dk]: http://kansaifp.doorkeeper.jp/events/17206
 [meetup2-didy_kithz-slides]: https://gist.github.com/didy-kithz/3faa098864e75e037c82
 [meetup2-murase_syuka-slides]: about:blank
-[meetup2-wakamatz-slides]: about:blank
+[meetup2-wakamatz-slides]: http://wakamatz.github.io/learning/kansaifp2_lambda_category.html#/
 [meetup2-tnoda-slides]: https://speakerdeck.com/tnoda/clojure-for-non-clojurians
 
 第壱回　型宣言・道場開き
