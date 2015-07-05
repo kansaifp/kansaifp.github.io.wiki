@@ -7,15 +7,21 @@
 + [@wakamatz] 再帰について ([動画][meetup3-wakamatz-movie]) 
 + [@philomel] 型レベルプログラミング ([スライド][meetup3-philomel-slides] , [動画][meetup3-philomel-movie])
 + [@its_out_of_tune] 『正しさ』の話 ([動画][meetup3-its_out_of_tune-movie]) 
++ ライトニングトークス ([動画][meetup3-lt-movie])
+  + [@solo_rab] CPLしませんか ([スライド][meetup3-solo_rab-slides])
+  + [@murase_syuka ] ATSのすゝめ
+  + [@tataminomusi] 関数型アセンブリー?! 〜Haskelで80年代のプログラミング〜
  
 [meetup3-dk]: https://kansaifp.doorkeeper.jp/events/26557
 [meetup3-Nakau-slides]: http://www.slideshare.net/rienakau/reflex-50150528
 [meetup3-philomel-slides]: http://philopon.github.io/kansaifp-3-3
+[meetup3-solo_rab-slides]　: https://t.co/eR6skfIjwc
 
 [meetup3-Nakau-movie]: https://www.youtube.com/watch?v=G24P2kR8O_w
 [meetup3-wakamatz-movie]: https://www.youtube.com/watch?v=mPH95hS3P1c
 [meetup3-philomel-movie]: https://www.youtube.com/watch?v=9oamYtuzuZQ
-[meetup3-its_out_of_tune-movie]: https://www.youtube.com/watch?v=uur8KT47XOY
+[meetup3-its_out_of_tune-movie]: https://www.youtube.com/watch?v=uur8KT47XOY-
+[meetup3-lt-movie]: https://www.youtube.com/watch?v=Wg3ePU7Y6y4
 
 第弐回　型継承・更なる修練
 ======================
@@ -78,3 +84,4 @@
 [@Nakau]: https://twitter.com/nakau
 [@philomel]: https://twitter.com/philomel
 [@its_out_of_tune]: https://twitter.com/its_out_of_tune
+[@solo_rab]: https://twitter.com/solo_rab
