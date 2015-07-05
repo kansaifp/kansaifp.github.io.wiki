@@ -21,7 +21,7 @@
 [meetup3-wakamatz-movie]: https://www.youtube.com/watch?v=mPH95hS3P1c
 [meetup3-philomel-movie]: https://www.youtube.com/watch?v=9oamYtuzuZQ
 [meetup3-its_out_of_tune-movie]: https://www.youtube.com/watch?v=uur8KT47XOY-
-[meetup3-lt-movie]: https://www.youtube.com/watch?v=Wg3ePU7Y6y4
+[meetup3-lt-movie]: https://www.youtube.com/watch?v=zKIFAhFp0vU
 
 第弐回　型継承・更なる修練
 ======================
