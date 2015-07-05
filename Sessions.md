@@ -5,13 +5,16 @@
 
 + [@Nakau] Reflexの紹介 ([スライド][meetup3-Nakau-slides], [動画][meetup3-Nakau-movie])
 + [@wakamatz] 再帰について ([動画][meetup3-wakamatz-movie]) 
++ [@philomel] 型レベルプログラミング ([スライド][meetup3-philomel-slides] , [動画][meetup3-philomel-movie])
  
 [meetup3-dk]: https://kansaifp.doorkeeper.jp/events/26557
 [meetup3-Nakau-slides]: http://www.slideshare.net/rienakau/reflex-50150528
+[meetup3-philomel-slides]: http://philopon.github.io/kansaifp-3-3
 
 
 [meetup3-Nakau-movie]: https://www.youtube.com/watch?v=G24P2kR8O_w
 [meetup3-wakamatz-movie]: https://www.youtube.com/watch?v=mPH95hS3P1c
+[meetup3-philomel-movie]: https://www.youtube.com/watch?v=9oamYtuzuZQ
 
 第弐回　型継承・更なる修練
 ======================
@@ -72,3 +75,4 @@
 [@wakamatz]: https://twitter.com/wakamatz
 [@tnoda]: https://twitter.com/tnoda_
 [@Nakau]: https://twitter.com/nakau
+[@philomel]: https://twitter.com/philomel
