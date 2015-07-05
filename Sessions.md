@@ -56,6 +56,8 @@
 [meetup1-hamazy-slides]: http://www.slideshare.net/hamazy/kasaifp-spray-intro
 [meetup1-fujiyan18-slides]: https://gist.github.com/fujiyan/e1b58d3d447843509477
 
+
+
 第零回　型定義・決起集会
 ====================
 
@@ -68,6 +70,9 @@
 [meetup0-dk]: http://kansaifp.doorkeeper.jp/events/12654
 [meetup0-notes]: https://app.simplenote.com/publish/9KKftb
 
+## 発表動画の集積基地
+
++ [youtube](https://www.youtube.com/playlist?list=PLv6R8OSrhyE3TblVVJItBE7fkzHN77P8S)
 <!-- Twitterリンク -->
 
 [@florets1]: https://twitter.com/florets1
