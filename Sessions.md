@@ -3,7 +3,7 @@
 
 ２０１５年７月４日([Doorkeeper][meetup3-dk])
 
-0. [@Nakau]　Reflexの紹介 ([スライド][meetup3-Nakau-slides])
+0. [@Nakau] Reflexの紹介 ([スライド][meetup3-Nakau-slides])
 
 [meetup3-dk]: https://kansaifp.doorkeeper.jp/events/26557
 [meetup3-Nakau-slides]: http://www.slideshare.net/rienakau/reflex-50150528
