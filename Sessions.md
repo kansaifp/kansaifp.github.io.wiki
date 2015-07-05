@@ -3,11 +3,15 @@
 
 ２０１５年７月４日([Doorkeeper][meetup3-dk])
 
-0. [@Nakau] Reflexの紹介 ([スライド][meetup3-Nakau-slides])
-
++ [@Nakau] Reflexの紹介 ([スライド][meetup3-Nakau-slides], [動画][meetup3-Nakau-movie])
++ [@wakamatz] 再帰について ([動画][meetup3-wakamatz-movie]) 
+ 
 [meetup3-dk]: https://kansaifp.doorkeeper.jp/events/26557
 [meetup3-Nakau-slides]: http://www.slideshare.net/rienakau/reflex-50150528
 
+
+[meetup3-Nakau-movie]: https://www.youtube.com/watch?v=G24P2kR8O_w
+[meetup3-wakamatz-movie]: https://www.youtube.com/watch?v=mPH95hS3P1c
 
 第弐回　型継承・更なる修練
 ======================
