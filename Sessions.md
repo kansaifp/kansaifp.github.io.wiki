@@ -1,3 +1,14 @@
+第参回　抽象的ナンセンス
+======================
+
+２０１５年７月４日([Doorkeeper][meetup3-dk])
+
+0. [@Nakau]　Reflexの紹介 ([スライド][meetup3-Nakau-slides])
+
+[meetup3-dk]: https://kansaifp.doorkeeper.jp/events/26557
+[meetup3-Nakau-slides]: http://www.slideshare.net/rienakau/reflex-50150528
+
+
 第弐回　型継承・更なる修練
 ======================
 
@@ -56,3 +67,4 @@
 [@murase_syuka]: https://twitter.com/murase_syuka
 [@wakamatz]: https://twitter.com/wakamatz
 [@tnoda]: https://twitter.com/tnoda_
+[@Nakau]: https://twitter.com/nakau
