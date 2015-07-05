@@ -9,13 +9,13 @@
 + [@its_out_of_tune] 『正しさ』の話 ([動画][meetup3-its_out_of_tune-movie]) 
 + ライトニングトークス ([動画][meetup3-lt-movie])
   + [@solo_rab] CPLしませんか ([スライド][meetup3-solo_rab-slides])
-  + [@murase_syuka ] ATSのすゝめ
+  + [@murase_syuka] ATSのすゝめ
   + [@tataminomusi] 関数型アセンブリー?! 〜Haskelで80年代のプログラミング〜
  
 [meetup3-dk]: https://kansaifp.doorkeeper.jp/events/26557
 [meetup3-Nakau-slides]: http://www.slideshare.net/rienakau/reflex-50150528
 [meetup3-philomel-slides]: http://philopon.github.io/kansaifp-3-3
-[meetup3-solo_rab-slides]　: https://t.co/eR6skfIjwc
+[meetup3-solo_rab-slides]: https://t.co/eR6skfIjwc
 
 [meetup3-Nakau-movie]: https://www.youtube.com/watch?v=G24P2kR8O_w
 [meetup3-wakamatz-movie]: https://www.youtube.com/watch?v=mPH95hS3P1c
