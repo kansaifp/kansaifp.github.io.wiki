@@ -72,7 +72,8 @@
 
 ## 発表動画の集積基地
 
-+ [youtube](https://www.youtube.com/playlist?list=PLv6R8OSrhyE3TblVVJItBE7fkzHN77P8S)
++ [YouTube「関西関数型道場チャンネル」](https://www.youtube.com/channel/UC0reXDozhh9IJrHLMWr6FMQ)
+
 <!-- Twitterリンク -->
 
 [@florets1]: https://twitter.com/florets1
