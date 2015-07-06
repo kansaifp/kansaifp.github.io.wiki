@@ -10,7 +10,7 @@
 + ライトニングトークス ([動画][meetup3-lt-movie])
   + [@solo_rab] CPLしませんか ([スライド][meetup3-solo_rab-slides])
   + [@murase_syuka] ATSのすゝめ
-  + [@tataminomusi] 関数型アセンブリー?! 〜Haskelで80年代のプログラミング〜
+  + [@tataminomusi] 関数型アセンブリー?! 〜Haskellで80年代のプログラミング〜
  
 [meetup3-dk]: https://kansaifp.doorkeeper.jp/events/26557
 [meetup3-Nakau-slides]: http://www.slideshare.net/rienakau/reflex-50150528
